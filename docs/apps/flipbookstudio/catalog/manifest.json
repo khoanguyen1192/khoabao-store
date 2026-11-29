@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "categories": [
     {
       "type": "nature",
@@ -36,6 +36,78 @@
         "ja": "海",
         "nl": "Oceaan",
         "pl": "Ocean"
+      }
+    },
+    {
+      "type": "beginner",
+      "names": {
+        "en": "Beginner",
+        "vi": "Cơ bản",
+        "id": "Pemula",
+        "hi": "शुरुआती",
+        "es": "Principiante",
+        "pt-BR": "Iniciante",
+        "fr": "Débutant",
+        "ko": "초급",
+        "de": "Anfänger",
+        "ms": "Pemula",
+        "ja": "初級",
+        "nl": "Beginner",
+        "pl": "Początkujący"
+      }
+    },
+    {
+      "type": "animals",
+      "names": {
+        "en": "Animals",
+        "vi": "Động vật",
+        "id": "Hewan",
+        "hi": "जानवर",
+        "es": "Animales",
+        "pt-BR": "Animais",
+        "fr": "Animaux",
+        "ko": "동물",
+        "de": "Tiere",
+        "ms": "Haiwan",
+        "ja": "動物",
+        "nl": "Dieren",
+        "pl": "Zwierzęta"
+      }
+    },
+    {
+      "type": "space",
+      "names": {
+        "en": "Space",
+        "vi": "Vũ trụ",
+        "id": "Antariksa",
+        "hi": "अंतरिक्ष",
+        "es": "Espacio",
+        "pt-BR": "Espaço",
+        "fr": "Espace",
+        "ko": "우주",
+        "de": "Weltraum",
+        "ms": "Angkasa",
+        "ja": "宇宙",
+        "nl": "Ruimte",
+        "pl": "Kosmos"
+      }
+    },
+    {
+      "type": "everyday",
+      "names": {
+        "en": "Everyday",
+        "vi": "Đời thường",
+        "id": "Sehari-hari",
+        "hi": "रोज़मर्रा",
+        "es": "Vida cotidiana",
+        "pt-BR": "Dia a dia",
+        "fr": "Au quotidien",
+        "ko": "일상",
+        "de": "Alltag",
+        "ms": "Seharian",
+        "ja": "日常",
+        "nl": "Alledaags",
+        "pl": "Codzienność"
       }
     }
   ],
@@ -97,9 +169,964 @@
       "isPremium": true,
       "isEnable": true,
       "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-blob",
+      "displayNames": {
+        "en": "Bouncy blob",
+        "vi": "Khối dẻo nảy",
+        "id": "Gumpalan memantul",
+        "hi": "उछलता गोला",
+        "es": "Masa saltarina",
+        "pt-BR": "Bolinha saltitante",
+        "fr": "Petite boule rebondissante",
+        "ko": "통통 튀는 말랑이",
+        "de": "Hüpfender Klecks",
+        "ms": "Gumpalan melantun",
+        "ja": "ぷるぷるジャンプ",
+        "nl": "Stuiterend bolletje",
+        "pl": "Skaczący kleks"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-3.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-0.png",
+      "complexity": "easy",
+      "category": "beginner",
+      "isPremium": false,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-penguin",
+      "displayNames": {
+        "en": "Penguin waddle",
+        "vi": "Chim cánh cụt lạch bạch",
+        "id": "Langkah penguin",
+        "hi": "पेंगुइन की चाल",
+        "es": "Pasitos de pingüino",
+        "pt-BR": "Passinhos de pinguim",
+        "fr": "Pas de manchot",
+        "ko": "뒤뚱뒤뚱 펭귄",
+        "de": "Pinguin watschelt",
+        "ms": "Langkah penguin",
+        "ja": "ペンギンのよちよち歩き",
+        "nl": "Waggelende pinguïn",
+        "pl": "Kołyszący się pingwin"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-0.png",
+      "complexity": "medium",
+      "category": "animals",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-owl",
+      "displayNames": {
+        "en": "Sleepy owl",
+        "vi": "Cú nhỏ buồn ngủ",
+        "id": "Burung hantu mengantuk",
+        "hi": "नींद में उल्लू",
+        "es": "Búho soñoliento",
+        "pt-BR": "Coruja sonolenta",
+        "fr": "Chouette endormie",
+        "ko": "졸린 부엉이",
+        "de": "Schläfrige Eule",
+        "ms": "Burung hantu mengantuk",
+        "ja": "ねむたいフクロウ",
+        "nl": "Slaperige uil",
+        "pl": "Senna sówka"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-0.png",
+      "complexity": "medium",
+      "category": "animals",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-redpanda",
+      "displayNames": {
+        "en": "Red panda wave",
+        "vi": "Gấu trúc đỏ vẫy tay",
+        "id": "Lambaian panda merah",
+        "hi": "लाल पांडा का अभिवादन",
+        "es": "Saludo de panda rojo",
+        "pt-BR": "Aceno do panda-vermelho",
+        "fr": "Salut du panda roux",
+        "ko": "레서판다의 인사",
+        "de": "Roter Panda winkt",
+        "ms": "Lambaian panda merah",
+        "ja": "レッサーパンダのあいさつ",
+        "nl": "Rode panda zwaait",
+        "pl": "Panda mała macha"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-0.png",
+      "complexity": "hard",
+      "category": "animals",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-puppy",
+      "displayNames": {
+        "en": "Puppy tail wag",
+        "vi": "Chó con vẫy đuôi",
+        "id": "Ekor anak anjing",
+        "hi": "पिल्ले की हिलती पूँछ",
+        "es": "La cola del cachorro",
+        "pt-BR": "Rabinho do cachorro",
+        "fr": "La queue du chiot",
+        "ko": "강아지의 꼬리 흔들기",
+        "de": "Welpe wedelt",
+        "ms": "Ekor anak anjing",
+        "ja": "子犬のしっぽふり",
+        "nl": "Kwispelend hondje",
+        "pl": "Machający ogonek szczeniaka"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-0.png",
+      "complexity": "hard",
+      "category": "animals",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-bear",
+      "displayNames": {
+        "en": "Sleepy bear yawn",
+        "vi": "Gấu nhỏ ngáp ngủ",
+        "id": "Beruang menguap",
+        "hi": "भालू की जम्हाई",
+        "es": "Bostezo de osito",
+        "pt-BR": "Bocejo do ursinho",
+        "fr": "Bâillement de nounours",
+        "ko": "아기 곰의 하품",
+        "de": "Kleiner Bär gähnt",
+        "ms": "Beruang menguap",
+        "ja": "子グマのあくび",
+        "nl": "Gapend beertje",
+        "pl": "Ziewający miś"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-0.png",
+      "complexity": "medium",
+      "category": "animals",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-frog",
+      "displayNames": {
+        "en": "Frog hop",
+        "vi": "Ếch nhảy",
+        "id": "Lompatan katak",
+        "hi": "मेंढक की छलाँग",
+        "es": "Salto de rana",
+        "pt-BR": "Salto do sapo",
+        "fr": "Saut de grenouille",
+        "ko": "개구리 점프",
+        "de": "Froschsprung",
+        "ms": "Lompatan katak",
+        "ja": "カエルのジャンプ",
+        "nl": "Kikkersprong",
+        "pl": "Skok żaby"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-3.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-0.png",
+      "complexity": "easy",
+      "category": "animals",
+      "isPremium": false,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-sprout",
+      "displayNames": {
+        "en": "A growing sprout",
+        "vi": "Mầm cây lớn lên",
+        "id": "Tunas bertumbuh",
+        "hi": "बढ़ता नन्हा पौधा",
+        "es": "Un brote que crece",
+        "pt-BR": "Um broto crescendo",
+        "fr": "Une pousse grandit",
+        "ko": "자라는 새싹",
+        "de": "Ein Keimling wächst",
+        "ms": "Tunas membesar",
+        "ja": "育つ小さな芽",
+        "nl": "Een groeiend plantje",
+        "pl": "Rosnąca sadzonka"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-0.png",
+      "complexity": "hard",
+      "category": "nature",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-flower",
+      "displayNames": {
+        "en": "Flower in the breeze",
+        "vi": "Hoa đung đưa",
+        "id": "Bunga tertiup angin",
+        "hi": "हवा में फूल",
+        "es": "Flor en la brisa",
+        "pt-BR": "Flor na brisa",
+        "fr": "Fleur dans la brise",
+        "ko": "바람에 흔들리는 꽃",
+        "de": "Blume im Wind",
+        "ms": "Bunga ditiup angin",
+        "ja": "そよ風にゆれる花",
+        "nl": "Bloem in de wind",
+        "pl": "Kwiat na wietrze"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-0.png",
+      "complexity": "hard",
+      "category": "nature",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-raincloud",
+      "displayNames": {
+        "en": "Little rain cloud",
+        "vi": "Mây nhỏ mưa rơi",
+        "id": "Awan hujan kecil",
+        "hi": "नन्हा बारिश का बादल",
+        "es": "Nubecita de lluvia",
+        "pt-BR": "Nuvem de chuva",
+        "fr": "Petit nuage de pluie",
+        "ko": "작은 비구름",
+        "de": "Kleine Regenwolke",
+        "ms": "Awan hujan kecil",
+        "ja": "小さな雨雲",
+        "nl": "Klein regenwolkje",
+        "pl": "Mała deszczowa chmurka"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-0.png",
+      "complexity": "medium",
+      "category": "nature",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-leaf",
+      "displayNames": {
+        "en": "Drifting leaf",
+        "vi": "Lá bay trong gió",
+        "id": "Daun melayang",
+        "hi": "उड़ता पत्ता",
+        "es": "Hoja al viento",
+        "pt-BR": "Folha ao vento",
+        "fr": "Feuille au vent",
+        "ko": "바람에 날리는 잎",
+        "de": "Blatt im Wind",
+        "ms": "Daun melayang",
+        "ja": "風に舞う葉っぱ",
+        "nl": "Dwarrelend blaadje",
+        "pl": "Tańczący liść"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-3.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-0.png",
+      "complexity": "easy",
+      "category": "nature",
+      "isPremium": false,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-turtle",
+      "displayNames": {
+        "en": "Turtle swim",
+        "vi": "Rùa bơi",
+        "id": "Kura-kura berenang",
+        "hi": "तैरता कछुआ",
+        "es": "Tortuga nadando",
+        "pt-BR": "Tartaruga nadando",
+        "fr": "Tortue à la nage",
+        "ko": "헤엄치는 거북이",
+        "de": "Schildkröte schwimmt",
+        "ms": "Penyu berenang",
+        "ja": "泳ぐカメ",
+        "nl": "Zwemmende schildpad",
+        "pl": "Pływający żółw"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-0.png",
+      "complexity": "medium",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-jellyfish",
+      "displayNames": {
+        "en": "Jellyfish pulse",
+        "vi": "Sứa nhịp nhàng",
+        "id": "Denyut ubur-ubur",
+        "hi": "जेलीफ़िश की लय",
+        "es": "Pulso de medusa",
+        "pt-BR": "Pulsar da água-viva",
+        "fr": "Pulsation de méduse",
+        "ko": "해파리의 움직임",
+        "de": "Pulsierende Qualle",
+        "ms": "Denyutan obor-obor",
+        "ja": "クラゲのリズム",
+        "nl": "Pulserende kwal",
+        "pl": "Pulsująca meduza"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-0.png",
+      "complexity": "medium",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-octopus",
+      "displayNames": {
+        "en": "Octopus hello",
+        "vi": "Bạch tuộc chào bạn",
+        "id": "Salam gurita",
+        "hi": "ऑक्टोपस का नमस्ते",
+        "es": "Saludo de pulpo",
+        "pt-BR": "Olá do polvo",
+        "fr": "Bonjour du poulpe",
+        "ko": "문어의 인사",
+        "de": "Oktopus sagt Hallo",
+        "ms": "Salam sotong kurita",
+        "ja": "タコのあいさつ",
+        "nl": "Octopus zegt hallo",
+        "pl": "Ośmiornica wita"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-0.png",
+      "complexity": "hard",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-goldfish",
+      "displayNames": {
+        "en": "Goldfish turn",
+        "vi": "Cá vàng quay mình",
+        "id": "Ikan mas berputar",
+        "hi": "मुड़ती सुनहरी मछली",
+        "es": "Giro de pez dorado",
+        "pt-BR": "Peixinho girando",
+        "fr": "Demi-tour du poisson rouge",
+        "ko": "돌아서는 금붕어",
+        "de": "Goldfisch wendet",
+        "ms": "Ikan emas berpusing",
+        "ja": "金魚のターン",
+        "nl": "Draaiende goudvis",
+        "pl": "Obracająca się złota rybka"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-0.png",
+      "complexity": "medium",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-crab",
+      "displayNames": {
+        "en": "Crab sidestep",
+        "vi": "Cua bước ngang",
+        "id": "Kepiting berjalan",
+        "hi": "केकड़े की चाल",
+        "es": "Pasitos de cangrejo",
+        "pt-BR": "Passinhos de caranguejo",
+        "fr": "Pas de crabe",
+        "ko": "옆으로 걷는 게",
+        "de": "Krabbe geht seitwärts",
+        "ms": "Ketam berjalan",
+        "ja": "カニの横歩き",
+        "nl": "Zijwaartse krab",
+        "pl": "Krab idzie bokiem"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-0.png",
+      "complexity": "medium",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-comet",
+      "displayNames": {
+        "en": "Little comet",
+        "vi": "Sao chổi nhỏ",
+        "id": "Komet kecil",
+        "hi": "नन्हा धूमकेतु",
+        "es": "Pequeño cometa",
+        "pt-BR": "Pequeno cometa",
+        "fr": "Petite comète",
+        "ko": "작은 혜성",
+        "de": "Kleiner Komet",
+        "ms": "Komet kecil",
+        "ja": "小さな彗星",
+        "nl": "Kleine komeet",
+        "pl": "Mała kometa"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-3.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-0.png",
+      "complexity": "easy",
+      "category": "space",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-robot",
+      "displayNames": {
+        "en": "Robot wave",
+        "vi": "Robot vẫy tay",
+        "id": "Lambaian robot",
+        "hi": "रोबोट का अभिवादन",
+        "es": "Saludo de robot",
+        "pt-BR": "Aceno do robô",
+        "fr": "Salut du robot",
+        "ko": "로봇의 인사",
+        "de": "Roboter winkt",
+        "ms": "Lambaian robot",
+        "ja": "ロボットのあいさつ",
+        "nl": "Robot zwaait",
+        "pl": "Robot macha"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-0.png",
+      "complexity": "medium",
+      "category": "space",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-astronaut",
+      "displayNames": {
+        "en": "Floating astronaut",
+        "vi": "Phi hành gia lơ lửng",
+        "id": "Astronaut melayang",
+        "hi": "तैरता अंतरिक्ष यात्री",
+        "es": "Astronauta flotante",
+        "pt-BR": "Astronauta flutuando",
+        "fr": "Astronaute flottant",
+        "ko": "떠다니는 우주인",
+        "de": "Schwebender Astronaut",
+        "ms": "Angkasawan terapung",
+        "ja": "ふわふわ宇宙飛行士",
+        "nl": "Zwevende astronaut",
+        "pl": "Unoszący się astronauta"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-7.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-8.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-9.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-10.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-11.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-0.png",
+      "complexity": "hard",
+      "category": "space",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-moon",
+      "displayNames": {
+        "en": "Moon glow",
+        "vi": "Trăng tỏa sáng",
+        "id": "Cahaya bulan",
+        "hi": "चाँद की चमक",
+        "es": "Brillo de luna",
+        "pt-BR": "Brilho da lua",
+        "fr": "Lueur de lune",
+        "ko": "달빛",
+        "de": "Mondschein",
+        "ms": "Sinar bulan",
+        "ja": "月の光",
+        "nl": "Maangloed",
+        "pl": "Blask księżyca"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-0.png",
+      "complexity": "medium",
+      "category": "space",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-mug",
+      "displayNames": {
+        "en": "A warm cup",
+        "vi": "Tách trà ấm",
+        "id": "Cangkir hangat",
+        "hi": "गरम प्याला",
+        "es": "Una taza caliente",
+        "pt-BR": "Uma xícara quentinha",
+        "fr": "Une tasse bien chaude",
+        "ko": "따뜻한 한 잔",
+        "de": "Eine warme Tasse",
+        "ms": "Secawan minuman hangat",
+        "ja": "あたたかい一杯",
+        "nl": "Een warme kop",
+        "pl": "Ciepły kubek"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-0.png",
+      "complexity": "medium",
+      "category": "everyday",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-airplane",
+      "displayNames": {
+        "en": "Paper airplane",
+        "vi": "Máy bay giấy",
+        "id": "Pesawat kertas",
+        "hi": "कागज़ का हवाई जहाज़",
+        "es": "Avión de papel",
+        "pt-BR": "Avião de papel",
+        "fr": "Avion en papier",
+        "ko": "종이비행기",
+        "de": "Papierflieger",
+        "ms": "Kapal terbang kertas",
+        "ja": "紙ひこうき",
+        "nl": "Papieren vliegtuig",
+        "pl": "Papierowy samolot"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-0.png",
+      "complexity": "medium",
+      "category": "everyday",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-candle",
+      "displayNames": {
+        "en": "Candle flicker",
+        "vi": "Nến lung linh",
+        "id": "Nyala lilin",
+        "hi": "टिमटिमाती मोमबत्ती",
+        "es": "Vela parpadeante",
+        "pt-BR": "Chama da vela",
+        "fr": "Flamme de bougie",
+        "ko": "일렁이는 촛불",
+        "de": "Flackernde Kerze",
+        "ms": "Nyalaan lilin",
+        "ja": "ゆれるろうそく",
+        "nl": "Flakkerende kaars",
+        "pl": "Migocząca świeca"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-0.png",
+      "complexity": "medium",
+      "category": "everyday",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-toast",
+      "displayNames": {
+        "en": "Happy toast",
+        "vi": "Bánh mì vui vẻ",
+        "id": "Roti ceria",
+        "hi": "खुश टोस्ट",
+        "es": "Tostada feliz",
+        "pt-BR": "Torrada feliz",
+        "fr": "Tartine joyeuse",
+        "ko": "행복한 토스트",
+        "de": "Fröhlicher Toast",
+        "ms": "Roti ceria",
+        "ja": "にこにこトースト",
+        "nl": "Vrolijke toast",
+        "pl": "Wesoły tost"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-3.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-4.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-5.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-6.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-7.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-0.png",
+      "complexity": "medium",
+      "category": "everyday",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-heart",
+      "displayNames": {
+        "en": "A beating heart",
+        "vi": "Trái tim nhịp đập",
+        "id": "Jantung berdetak",
+        "hi": "धड़कता दिल",
+        "es": "Un corazón que late",
+        "pt-BR": "Um coração batendo",
+        "fr": "Un cœur qui bat",
+        "ko": "두근두근 하트",
+        "de": "Ein schlagendes Herz",
+        "ms": "Jantung berdegup",
+        "ja": "どきどきハート",
+        "nl": "Een kloppend hart",
+        "pl": "Bijące serce"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-2.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-3.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-0.png",
+      "complexity": "easy",
+      "category": "everyday",
+      "isPremium": false,
+      "isEnable": true,
+      "copyright": false
     }
   ],
-  "stickers": [],
+  "stickers": [
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-0.png",
+      "category": "beginner"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-0.png",
+      "category": "animals"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-0.png",
+      "category": "nature"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-0.png",
+      "category": "nature"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-0.png",
+      "category": "nature"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-0.png",
+      "category": "nature"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-0.png",
+      "category": "ocean"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-0.png",
+      "category": "ocean"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-0.png",
+      "category": "ocean"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-0.png",
+      "category": "ocean"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-0.png",
+      "category": "ocean"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-0.png",
+      "category": "space"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-0.png",
+      "category": "space"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-0.png",
+      "category": "space"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-0.png",
+      "category": "space"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-0.png",
+      "category": "everyday"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-0.png",
+      "category": "everyday"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-0.png",
+      "category": "everyday"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-0.png",
+      "category": "everyday"
+    },
+    {
+      "imageUrl": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-0.png",
+      "category": "everyday"
+    }
+  ],
   "assets": {
     "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-0.png": {
       "sha256": "ae0814eec702bf327beb1b2018402b7dc281b69b3ea9225b736eb503960e97c0",
@@ -124,6 +1151,822 @@
     "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-2.png": {
       "sha256": "8be6f526c1252276c50e05fe8b6267d8ecd056fb281a62fc1bb58e7dc09c2d3d",
       "bytes": 227406
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-0.png": {
+      "sha256": "b87ace07a5d1dbfba37a0c987c952da9e2ed90a445fcb2665865177bd831edc9",
+      "bytes": 155356
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-1.png": {
+      "sha256": "40662188f6b15cbfcde720d2ef4326d991f093d2d11da1e56036c128ca1fa4be",
+      "bytes": 120942
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-2.png": {
+      "sha256": "d08c67cef9fed09080755159ba0c8a086c3a5441f2041e42d94ed216f0def733",
+      "bytes": 178888
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/blob-3.png": {
+      "sha256": "077bd92cfb833cb47a5e9c140575a944fd5264afa6efc7cfe749d7a1d6ffd2bc",
+      "bytes": 152937
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-0.png": {
+      "sha256": "34900b3ec846bfe58555bd488bfb2c54a76a4d94541ba207b33c6f39dd47a008",
+      "bytes": 293050
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-1.png": {
+      "sha256": "f4c352f2adb18093de0c6cdeee124047dc7f102dcc52c180f708951e93cb0e40",
+      "bytes": 289563
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-2.png": {
+      "sha256": "09bdd3599e0e3d8af5737145e4c2cda6f95f1d267ca49269183d1865b293ceb6",
+      "bytes": 285374
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-3.png": {
+      "sha256": "e9a3e76b02064feda10b4a017669d694b52101b8310ec28fbc382532c24711ac",
+      "bytes": 294210
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-4.png": {
+      "sha256": "2eeb7ca01e96b79b2bf3df96a6b4a105c2989e6619865518028c08309edf62bb",
+      "bytes": 293034
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-5.png": {
+      "sha256": "a5ed4ae4eebbfc475e6168c436d3d9c98abb6cecafe4e1acad28878ffbf24c1d",
+      "bytes": 289795
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-6.png": {
+      "sha256": "1fe7db1c9aed4439833dc52d96289c642f612cc3f5dec8a19a02bec3e0929789",
+      "bytes": 293019
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/penguin-7.png": {
+      "sha256": "8dd7319d0f80bb86397170ab0ce06d0054ad26a220c63f3e25660846ca8a10d4",
+      "bytes": 291503
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-0.png": {
+      "sha256": "9f731bce1f777527a1d23d0fdd1f3776813c1c4408fa18c078edbd63bfbbd841",
+      "bytes": 348409
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-1.png": {
+      "sha256": "5b5582039a8b64037f9a14ff769a25989c2fc9b9921b9c824fc72fc553be5570",
+      "bytes": 354260
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-2.png": {
+      "sha256": "4e91918600e9e50a98af223cabe0cb6ba964c3a9130e3f2a14badf1fd0c90f84",
+      "bytes": 351828
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-3.png": {
+      "sha256": "0e5a28b296b4a5c3a5e586f8d14fd3701d13a74a5cb7fe22fdd23212d22450b4",
+      "bytes": 355302
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-4.png": {
+      "sha256": "45e3a9ff723837b6b70bde09cae02e95adab8f38c88a5550762f3774f7e1e2f6",
+      "bytes": 349533
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-5.png": {
+      "sha256": "2472314471905dd6bbb142df4a45a7a7ed90b845d71d5312a899205ad97dd835",
+      "bytes": 352863
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-6.png": {
+      "sha256": "369c9764cb947e794e1931ab29e54ffee08cd1375611a8c1e497bfb5a8fcfe86",
+      "bytes": 348986
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/owl-7.png": {
+      "sha256": "593743ba01f2a3572e3e14c6c22e72462c837c8e1bb55677863c422bebd75660",
+      "bytes": 349833
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-0.png": {
+      "sha256": "2ba84fa759511cfce52c101a4fed90fa310713910c92680033ac773ddb5e9f11",
+      "bytes": 327788
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-1.png": {
+      "sha256": "02ef09133bbd4546774f5abb26fc1f26ab648d4616ff2ef884a81381038993e4",
+      "bytes": 330256
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-2.png": {
+      "sha256": "c63e0ab009bbc5252e072b3a31b466eec5d78b3f3d6b054fbe6e1583d0d73b9d",
+      "bytes": 327198
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-3.png": {
+      "sha256": "8c1c87d5dee84baf636d9bc73ac7fb96f872f8cf153af22af543b56fc7268fb9",
+      "bytes": 330347
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-4.png": {
+      "sha256": "e5d407a804cb7653bd81ef3c42c4306fdbe28e86d7cf0abcbafc9d8032c86c8c",
+      "bytes": 332519
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-5.png": {
+      "sha256": "58a6757efc399f32ceb4caf5825700e5a3d7924d112c5301341712e5cf427252",
+      "bytes": 334880
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-6.png": {
+      "sha256": "b5ea05100a330e7052312d7d513baade6ba56446a1e8f04a7299c5cfaace3679",
+      "bytes": 332498
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-7.png": {
+      "sha256": "0396a195735e5d74c90f3f296a3a6b97bf2fef7dc18c4e4e607d23b753cfa192",
+      "bytes": 323706
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-8.png": {
+      "sha256": "f59ed688c8fdc755d57457b4e0f7464f561e25a5667d97191c38932774b8233b",
+      "bytes": 321482
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-9.png": {
+      "sha256": "bfe7b97a3e053dacd9563dd3bf06f25549689c98b2552eddf7afef5a589a8ff4",
+      "bytes": 320214
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-10.png": {
+      "sha256": "5511d6df6b536c11cb79fad2b43b86b5da0d744880100b0a7957c1c0280b5002",
+      "bytes": 319710
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/redpanda-11.png": {
+      "sha256": "4f7b16da7aeaa19fb2464738d01cbf15696e43dd834a96c3bcd1976e6d377934",
+      "bytes": 322211
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-0.png": {
+      "sha256": "a6f51ca6c056d04ec2ec3f9ffe35c92f9fa67de6c535971ce939debc06870943",
+      "bytes": 318487
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-1.png": {
+      "sha256": "50f3204b65e0369050e0534f9977186a472ba7501b9f6e6bab1aa283c85e801b",
+      "bytes": 322573
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-2.png": {
+      "sha256": "4e272f3c67d949132ae5eb4c1c7d4e7feebf096604ac0c82ea0781ddc9e2b7cd",
+      "bytes": 329318
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-3.png": {
+      "sha256": "9e0b84a36bad01e197badf3121508dc634e83f93ae4408c7fc0f94e052f92bdc",
+      "bytes": 337038
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-4.png": {
+      "sha256": "2fea6bcb4f8c62b204b91d19607a5942f229ec4eb4707d875fb9d7f040b0b3df",
+      "bytes": 350337
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-5.png": {
+      "sha256": "469e678f2b4aeb74bad1eb99d2515a0ed31af0d80d9e52f3867b707171e38b31",
+      "bytes": 347507
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-6.png": {
+      "sha256": "3123884b0c473d2145daa7875a86bcf8f1a57eb745c62d93d0653ddb209179b3",
+      "bytes": 334995
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-7.png": {
+      "sha256": "eb649a0e017daeff25af3cc88c37e797fc5223c14c33453af9ea1e7e188f44a1",
+      "bytes": 325358
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-8.png": {
+      "sha256": "1555d0658c5a3ebb3141cba249c6b7ed88dd56fcd06391bee72d96ac79375139",
+      "bytes": 323729
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-9.png": {
+      "sha256": "2811a3f74c14a30565d2ec294febf62fbb360d2a9eaaf0aa58b795c8c3cc6ce1",
+      "bytes": 322559
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-10.png": {
+      "sha256": "d4cdb8874439824ee417d8ddc02612292bff0f70cc652ae9d7dc28d8aed8942e",
+      "bytes": 316807
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/puppy-11.png": {
+      "sha256": "70195adad39b3ef17c85457c2f4cea9583c3e686adec2c402acee95e655eee9a",
+      "bytes": 314537
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-0.png": {
+      "sha256": "219084f7b512d0873f8371eae911f681fb558d7fedffb5d6803b8ae39c3f755f",
+      "bytes": 351056
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-1.png": {
+      "sha256": "b04c70ea5bc1561e31ed8052fbe89879370734495d72b287f3f96b645c82808e",
+      "bytes": 351679
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-2.png": {
+      "sha256": "cf2d6dd142e6950ed3b3d3f49249d6ca806ec66354a32b45c58c3f36cef54a75",
+      "bytes": 349210
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-3.png": {
+      "sha256": "f8811c99bc20847577c16bfbcb5ae71abfe22ca502615b48a7f3ce82b0e99e35",
+      "bytes": 343781
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-4.png": {
+      "sha256": "cfd447b85de855276e7d3c5cbec2ba494863bed8dc071b8f0b33aadc371c3a78",
+      "bytes": 343594
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-5.png": {
+      "sha256": "635f2d22855e29dcc4a0179c8b5debd486be68e92ef63f22680b85d5e0aa1eec",
+      "bytes": 343706
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-6.png": {
+      "sha256": "63d043372ba4074f496aea2158c651df9f61643ba7808895ead239e6c164e209",
+      "bytes": 346310
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/bear-7.png": {
+      "sha256": "042682978bbb974086947b81d3f0c95ec9beafb7435bd7eec172bd03c1945dd0",
+      "bytes": 347486
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-0.png": {
+      "sha256": "47e86a2724758eb95b49059a2c3ebbdee0375416e1ce701c15ab17c826a47f0f",
+      "bytes": 194477
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-1.png": {
+      "sha256": "119a03d8f65be0f46da118e81ca6817e559c6898135f87a028b3be4813846cd4",
+      "bytes": 187028
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-2.png": {
+      "sha256": "ac10d43621f046dd47b2113312ca68a165506ed9f80f060f5d4cd1f688a4814f",
+      "bytes": 176190
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/frog-3.png": {
+      "sha256": "9bc3f72b08e6cef3766e2ab326beb18f41003c0428f3c597e5c0847b4b712129",
+      "bytes": 192960
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-0.png": {
+      "sha256": "59927ea41672c07159c61cbee96e47aa99d040aa94cb2f2b36a06c5b4958a033",
+      "bytes": 146666
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-1.png": {
+      "sha256": "c63831283580d311dc550a84fa9d4a11c048de414e261ecb308fea2f199a3713",
+      "bytes": 151604
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-2.png": {
+      "sha256": "e963f4ae6a43bf392684af1184eab11d893463146108c391c0e8e02923bcb910",
+      "bytes": 161878
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-3.png": {
+      "sha256": "3ac3b9f498f86bdbfec7576c1e595597d7e390eb269a6f2d3d24b1ddc1c8f173",
+      "bytes": 172542
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-4.png": {
+      "sha256": "e6ce519c909110f57def2eb0dabb31c95211083f8ec383e1321ee2b44bc13d42",
+      "bytes": 177939
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-5.png": {
+      "sha256": "5622cd0bf1721295628774aa962382cda9a2cbe741e155019f570bd0b705c0e5",
+      "bytes": 191378
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-6.png": {
+      "sha256": "533ee306d4cfa056420059f4ed46326dc7bb24ccd1b2c1b724f2e63ac29c4b40",
+      "bytes": 199942
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-7.png": {
+      "sha256": "2f2e189c8bdab1aed7ebde106b5e2537fbd705484640464ab4da62d74616ae65",
+      "bytes": 218780
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-8.png": {
+      "sha256": "8a20d049789c237be54b9f79d72eefca477f2967a5bef8c4be6932de4985cb6c",
+      "bytes": 225157
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-9.png": {
+      "sha256": "95290f05a50dc9b47baacea4ae648014c5fa97562fe135a032789794998ace2b",
+      "bytes": 231538
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-10.png": {
+      "sha256": "65baf80780389e2bddfa38921b61b2b3bc136cca0e717e7947cad2100ef825b9",
+      "bytes": 245247
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/sprout-11.png": {
+      "sha256": "81012b98ed769f8c2d3b20d27941923ab01d848a2d4fe09bf4282518a552af3a",
+      "bytes": 250514
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-0.png": {
+      "sha256": "a4cc219a1a10c2d9892fab8857fff2e9d8d2ea073d536102df9742fcf70502ba",
+      "bytes": 273401
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-1.png": {
+      "sha256": "96747371ea8a90270718cf9de64cb28cff6a948466e2ecf47783c35187374d6c",
+      "bytes": 281240
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-2.png": {
+      "sha256": "41178d4fcf6d8831611dae1771d575395660f0946c9a6ed31e9f701d5d4d1172",
+      "bytes": 276594
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-3.png": {
+      "sha256": "62f34a469288947a375dadc057ad5f67b94acaead3f215eae6708153dfb6e688",
+      "bytes": 259395
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-4.png": {
+      "sha256": "830c2daf598da46859799291b239c025eaa799cd1a9ab3a4577b01b0cd51ccb9",
+      "bytes": 275629
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-5.png": {
+      "sha256": "82994cbd29b70a7d042656afdc8fcc897aed67ad1a0bd8880ce9de2f38f2dfe2",
+      "bytes": 272721
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-6.png": {
+      "sha256": "f33452fa13c2fdde974174ee3f1104afc313a30019f3c7ef7fd21297e7752a7d",
+      "bytes": 281289
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-7.png": {
+      "sha256": "16d495a7db38143e51312642b84d85e5f6da67a48f795d9606d1a75c1e32c815",
+      "bytes": 280791
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-8.png": {
+      "sha256": "6bd929e53bc255f012db416945b38560a4198f97c3c47eb93ced119f8ef5fef5",
+      "bytes": 279155
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-9.png": {
+      "sha256": "89065a884510a738cbcad7e3420fca3dbc4f5177af57fa89cca0ef76c202c59c",
+      "bytes": 269847
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-10.png": {
+      "sha256": "898fa897ae67e4b3c37dd5abd483144060525f7d4fb0e9c7c93debe79794e277",
+      "bytes": 270890
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/flower-11.png": {
+      "sha256": "7af44d577def05fb1ec2183ccc4aebbe1f87d473e27a4bfb2c941aebf7212c37",
+      "bytes": 273156
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-0.png": {
+      "sha256": "b35fed45d0354ca484b585c47540dd4b178ee26a7423db528f394c08a80a52de",
+      "bytes": 384353
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-1.png": {
+      "sha256": "0f796e9dae512e116e49349224bd5f14ad3c4e748f2cae6c8228809f1547786d",
+      "bytes": 417905
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-2.png": {
+      "sha256": "0464e0a142f1ecbc455079995fb878e8ab828537c94ab1de5b805ce3a41dfc47",
+      "bytes": 428189
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-3.png": {
+      "sha256": "e9d5a53e6ce2efc1f3486aacda3a3737526db53854859e88fcfc11e6e60be668",
+      "bytes": 404234
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-4.png": {
+      "sha256": "6d47d3ce5ff1cc805577ba3578d000981319a2ac5f52ad907c5964d82fc76533",
+      "bytes": 405013
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-5.png": {
+      "sha256": "6c8bf7f9a62b1fd34059989936b64295c9369ce943d92a47946e021023a5a30d",
+      "bytes": 404522
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-6.png": {
+      "sha256": "bdc90bc00d79415c748ebeb3cfe0ad8dd13c43f3b6dfad1833a0801aa2b94ae3",
+      "bytes": 389207
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/raincloud-7.png": {
+      "sha256": "255cb48706e8bbb3290e6cbad3d0a57d2b59c07e8a56c73bc644af6419c4639a",
+      "bytes": 367146
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-0.png": {
+      "sha256": "1e649f33ef461b72bd722cccce9203ab840620b070617450b544012e2e28be38",
+      "bytes": 256147
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-1.png": {
+      "sha256": "11e795c2503a78c9f6d0e849269d28c52a1fa67959e580aee2197e8ccdfad976",
+      "bytes": 249026
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-2.png": {
+      "sha256": "7e4331be959fc6ae16881db2b22ac64a503749d30c0e3d3fb832e3f9f5d04b49",
+      "bytes": 237153
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/leaf-3.png": {
+      "sha256": "8d1153f42b38415d0c5becd8c39ed083849d9cffd1ba0db2a8fcafa76c0faf20",
+      "bytes": 222925
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-0.png": {
+      "sha256": "ae043b905000b25823991ff15f63e05060660aa667159eb1642ea8efe5ff5e94",
+      "bytes": 246841
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-1.png": {
+      "sha256": "8847194dfd69857026df4093f98f16d27990a40c8e6a85794d5d813c6e1bdc14",
+      "bytes": 251894
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-2.png": {
+      "sha256": "1c4fde7b5d98b791b7a07051cdc7ba177a7c503713098d4bfc2bc30c608f3a03",
+      "bytes": 247770
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-3.png": {
+      "sha256": "d2b17be17c83bcbdfb3aa820e348a84e127babb10e475f62351bea529dac4b18",
+      "bytes": 252597
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-4.png": {
+      "sha256": "11063f1740be5b8d6c45f144cb5a858fc9a17d9a3da8898e55d5e7f9075ee66d",
+      "bytes": 260480
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-5.png": {
+      "sha256": "965e39bd7a0ddf1b96cdf7554ae18dac38121385e9fe8b33e035c95b14a297d0",
+      "bytes": 251820
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-6.png": {
+      "sha256": "bfb609e19dc39f978e0864b00c64a28f070bb6a5dc19a2b38bd2908309bbdaf9",
+      "bytes": 232543
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/turtle-7.png": {
+      "sha256": "9ab46dc5feeb0c47d7657d41ce58ae0fb8401f814dcf7ecaf31dca019e01211c",
+      "bytes": 233463
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-0.png": {
+      "sha256": "14c509c981f8d90283b581866e59a2f7313837a01d6412f914cc7a9e7f2e650e",
+      "bytes": 297048
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-1.png": {
+      "sha256": "06a415a16b0445af6077c85d303899b750fc2f214d4e6ba82921ae3cfd927c61",
+      "bytes": 340311
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-2.png": {
+      "sha256": "93f0fb719e86d174e339e020bb05c7326edae5ac35e85e6f432c503690c9272f",
+      "bytes": 384825
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-3.png": {
+      "sha256": "96f1214481c7a62de094217c85c74fe89dcddba393b31b1aeb6ee82fb89c64da",
+      "bytes": 424558
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-4.png": {
+      "sha256": "6e4565c8c23c4b5a6f341c7bb9ce6618520c6180119e40a9d1d2cee5fb65e370",
+      "bytes": 414907
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-5.png": {
+      "sha256": "c9cf27e4f54ae3f96abd4b8163dce196dd0578d1d0d54ddca724d7bab25bacd8",
+      "bytes": 382074
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-6.png": {
+      "sha256": "4726377a30d4941c3ab2f1258717b3c468d6e98ad84f618c64e7af6d9dfcf5ca",
+      "bytes": 333709
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/jellyfish-7.png": {
+      "sha256": "c07538d13846fb4fe774b32710876c2f0f8f0eec5b1d59a0ec03dbc450619c79",
+      "bytes": 286986
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-0.png": {
+      "sha256": "df2beecea8d0621475fb46502fa2c1da44945712ddf5653d745790e9846e04c3",
+      "bytes": 498281
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-1.png": {
+      "sha256": "03c60360eadee48aec0b674224ebe7d486bf8a392dac526c0451ec2848a11fe2",
+      "bytes": 500252
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-2.png": {
+      "sha256": "329f7b556ded04c4c43293fe6de03b9480ebdb50be2d900712544ec328297cdb",
+      "bytes": 500148
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-3.png": {
+      "sha256": "5ac4d8b5cb28a876cfcebc69c9b444b7cb75c2e17150a87eeae0c96feaee5499",
+      "bytes": 502958
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-4.png": {
+      "sha256": "20017e7a4c1362e866224d08c52754832429d1b6523217369031a41a0bc8b28e",
+      "bytes": 503736
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-5.png": {
+      "sha256": "f6e9b794d13c5aa5e671505e77a697ce4d669b31eba6e269b13993e2275bde9c",
+      "bytes": 506884
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-6.png": {
+      "sha256": "2d029e67744c8e6ca35504d9639235aac4f62a2a6166fa2a6adfb57cf95311a9",
+      "bytes": 504172
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-7.png": {
+      "sha256": "754f1bf741097baae7a372e8c0199cff1957bcba7ba93d5237c5f949604fa252",
+      "bytes": 504050
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-8.png": {
+      "sha256": "df7a49d139620b9fbda88a4022b167c88e080f3f210bbe6142c914336d4a7a00",
+      "bytes": 503597
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-9.png": {
+      "sha256": "ed77d51c35620dea9f59f4be6f029fb85c4ceff5db2619ee8a70204495fa2d48",
+      "bytes": 501249
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-10.png": {
+      "sha256": "ef78d9a2b869175af2d4415f8f8182119d4d58b95967cf843ee4a6418fa28396",
+      "bytes": 500300
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/octopus-11.png": {
+      "sha256": "8b4135f77f53527ce7cde4e504e1d65c87d596b6d19f0e1276f987a921f1546e",
+      "bytes": 498775
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-0.png": {
+      "sha256": "31e913cd2ffd9e750ac2559c92386402e808fac55edfb322e5050d2f479d1fb1",
+      "bytes": 288474
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-1.png": {
+      "sha256": "3e208421d68e9fb7168bf017749fab39e7ecb853f8968c0d673f8b9de5de7de9",
+      "bytes": 293645
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-2.png": {
+      "sha256": "54117198e4bf57599b729017fbe0fbad6dd98740f8316654acc3d0f9e4edf292",
+      "bytes": 301645
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-3.png": {
+      "sha256": "df9cee2ece5914fe638b81a8cf96ad0cbf9fd9b9a4a3b949de00c7f8aa3c73d7",
+      "bytes": 281168
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-4.png": {
+      "sha256": "009f161ae7edcbad1fa1e06564f88de6ae81ae680cae70c5e4887da7e2b9bd0d",
+      "bytes": 300143
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-5.png": {
+      "sha256": "849b4eb44ee58ba61005de6bf3d9ee50255bb876bdd3ce4a3a9a5aeb6cf36fe2",
+      "bytes": 302188
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-6.png": {
+      "sha256": "08cc0c9052ad1abf4cd6500ce15f2c71dee78e87d03c200740ee38553c86bdd5",
+      "bytes": 290850
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/goldfish-7.png": {
+      "sha256": "279eb21ba241101a444e2d2485cc6530ffc70c1c691e90093cf0c70807fa18ba",
+      "bytes": 282737
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-0.png": {
+      "sha256": "1d098774f5197837359433fcc3a3c4d74921f8ce05560960f132097e50048141",
+      "bytes": 279066
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-1.png": {
+      "sha256": "8e2aff0ba5440b12525e6176306fdf63d3e9c9f6f842967575a236b8c241b6fd",
+      "bytes": 283469
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-2.png": {
+      "sha256": "399903c228e90b4f53ec71c7baf28a12912cc2bf6f72073b032f6d53f9304968",
+      "bytes": 290140
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-3.png": {
+      "sha256": "daa0c06a5deebbe3d2f5f7205d4669316566565634e00538956e8b73c5cdc491",
+      "bytes": 283244
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-4.png": {
+      "sha256": "a1ec5eccfd66ff01bb827a16126a654639af3b14649531cd7170869fe31200cd",
+      "bytes": 277361
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-5.png": {
+      "sha256": "8030fcfa5e2a69805439af3b49562f3ac47aa7bc2cf3b32b4306298e52452098",
+      "bytes": 285158
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-6.png": {
+      "sha256": "7e0e36eb71c90c844e1fc665acb144343ff44379b950a0d4d4558d155e5d2a07",
+      "bytes": 276408
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/crab-7.png": {
+      "sha256": "ef63610002e4e98406f27cdc9b6e75439a1845543b2ae55bb3417fac6745aef7",
+      "bytes": 268287
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-0.png": {
+      "sha256": "de592d4f8794ce51739fa8c390c5cc3b14fa29b73c8a2cf6f629ce93f7b50d52",
+      "bytes": 132735
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-1.png": {
+      "sha256": "059cf175fbf2b4f1ab99aa6f569e2495b42c4ea1b32ac582d40e36fb78c3668e",
+      "bytes": 108046
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-2.png": {
+      "sha256": "4dcb326796982ca98f82dc088a9aa06773c816f8332a2713fc32aa84799d6727",
+      "bytes": 123704
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/comet-3.png": {
+      "sha256": "8532b8e9d7a9d9f86fa94fb23bb15296c72c939f4a53d0cff7cf6713b70b773c",
+      "bytes": 120962
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-0.png": {
+      "sha256": "d940b5ba5ccc6444e32de85c8c100a43251aa2242c2ae58ef73754f14974ab72",
+      "bytes": 276033
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-1.png": {
+      "sha256": "175c6a30e4cebe7c37225d579db684f1de2b25fd2d745dd5f4a18b5602d2118c",
+      "bytes": 289170
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-2.png": {
+      "sha256": "bc1addec992afdb3e6433c9252105647dbb193f9cb6bb674d020218e8e11aa4a",
+      "bytes": 286225
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-3.png": {
+      "sha256": "237980b4d79a60e9a76e67bc3d62c0f549978a8dd4862704bc95f87ccfe33126",
+      "bytes": 281628
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-4.png": {
+      "sha256": "f3ebfea35e2cc58dec721435cf44554e3f34d173ddc886aef8ebd42f11b1c88b",
+      "bytes": 277208
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-5.png": {
+      "sha256": "366a03a43752dcf6fc72e9cb32ce9ac46d391977f13a5783ec034a556be52416",
+      "bytes": 273609
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-6.png": {
+      "sha256": "831af6198bb46e58c09308839531f15764c5d65d667af3b8fc088f2bdac3b6c4",
+      "bytes": 269133
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/robot-7.png": {
+      "sha256": "559a4d251a0ef015fcecb696429d6036514e97af075bd1ad0e35b51d528c5292",
+      "bytes": 261564
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-0.png": {
+      "sha256": "9918c1b86bd497935eee27f0097763f99dac800fe116d217f726088b3a215535",
+      "bytes": 273203
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-1.png": {
+      "sha256": "07401e4a641696e2017e00bdce44222928f3a1849a26fb2f20d00e08266c58b4",
+      "bytes": 273763
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-2.png": {
+      "sha256": "480672e29475b9b22c32218554084cf9dd4f55086072c18b23f3793af33e2c64",
+      "bytes": 279695
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-3.png": {
+      "sha256": "17944935c7c019300583986ae6f2eac90c96e82679b4e49e8aa31c31d5186db8",
+      "bytes": 281266
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-4.png": {
+      "sha256": "73ee2163a69148e6e27ba4f5207ee9948205a5c575c99ab7f1044e990ae6135a",
+      "bytes": 287764
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-5.png": {
+      "sha256": "720b433783052d576a7cdbb42c8e1774cde5d6308bbaf55af317a09a95a73cf0",
+      "bytes": 294061
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-6.png": {
+      "sha256": "e291d209039c569b67722d956d5d030f51e6706e08326de845d78d8c55280db8",
+      "bytes": 291731
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-7.png": {
+      "sha256": "7101e14e1f711537da3f02a97b94d655c37de19a125356175846e2aab7e75074",
+      "bytes": 289353
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-8.png": {
+      "sha256": "f88f9f7d7384d8564f417b0d2e4f7c9f6e59e5f942f4ba81e7ca0c54b67eeda3",
+      "bytes": 281875
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-9.png": {
+      "sha256": "61e8f37e0baa29fb14c435898b8baaefa91362a8ff19ffbc392c8e32b9bddfda",
+      "bytes": 279556
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-10.png": {
+      "sha256": "62bb365308db8c281e06e5043d39d043d432f9f0cf0af1b0581554e382c377a2",
+      "bytes": 278022
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/astronaut-11.png": {
+      "sha256": "5a67d6f15917a7d4bb6ce11bd4da6d0234981b952207415636e6d8a21b677dbd",
+      "bytes": 277334
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-0.png": {
+      "sha256": "8f6c433227fa5b91cd70b5a79047a8faf6ae682a01ca1e49b3703f364362cd96",
+      "bytes": 370870
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-1.png": {
+      "sha256": "f2c125397607151d2f1b291dedb17c8175a84d49305b7350d23e03d16373a85d",
+      "bytes": 360921
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-2.png": {
+      "sha256": "fbdddbc16da91506f7125f5a25daf4417d0b87c4f613406878e0a539717278f3",
+      "bytes": 355475
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-3.png": {
+      "sha256": "cf6a5711aa489361c26d145d38f1073cfe61bde2304392f5475fec89400511c7",
+      "bytes": 335312
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-4.png": {
+      "sha256": "da762730c24a462af4ddafa1bca5f9de83e57f6b9f4b6f8b9ab86f648824d76c",
+      "bytes": 354430
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-5.png": {
+      "sha256": "4dc4f04d55118bdcc7b4cd8cbbc1814e1e1f413426a2143e8b4deeca4069838e",
+      "bytes": 365197
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-6.png": {
+      "sha256": "206d7870fe4dcf42fb6abef5189903b8fafea38ee1ab7119bf64da8ad750e398",
+      "bytes": 367458
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/moon-7.png": {
+      "sha256": "d4c6b36222f5d6a57ed8fdf8681e0ff1e1ef86b5efcb4caa624d97f0e2c9c523",
+      "bytes": 354264
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-0.png": {
+      "sha256": "7ba8dfd47de4a5ca41428d6eaa3b8fe1c3ae1aaebf2fac3c6897ca859dafb1d4",
+      "bytes": 246783
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-1.png": {
+      "sha256": "b5ee7f6107b2a1e4119652776686d061d7726a931cebb1dceea752b7e1bea06a",
+      "bytes": 257749
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-2.png": {
+      "sha256": "aa47262c3c37b6e8d37ef921d48ef7b57679433903eebd94f4f7dd30404fa934",
+      "bytes": 269768
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-3.png": {
+      "sha256": "0e070ab571baece959e1df18e1b2ed0bdfab987de28200ebd7ff6c1846bedd7a",
+      "bytes": 284082
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-4.png": {
+      "sha256": "f9183d757f6c77e9dbcd517c9f308c14e670e12975763680abf197145ce65353",
+      "bytes": 280053
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-5.png": {
+      "sha256": "439a8dc41d124ca11f64efde933c73588f349ddca1102c86b881c7a5c6e2d5ac",
+      "bytes": 265183
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-6.png": {
+      "sha256": "aec5f4fd8c60d2910434876788ff54c3c527f02e38c523add59d45486e9d617f",
+      "bytes": 251958
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/mug-7.png": {
+      "sha256": "3c6f302eceaf99325092be7fb1c9dbec3addc77dd47a256df87203213ce1c180",
+      "bytes": 242364
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-0.png": {
+      "sha256": "d1c5b4af6b4aa815e3037ad330c43ba4ee2887fb7b64ce2e5eda74e8ea916898",
+      "bytes": 168059
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-1.png": {
+      "sha256": "81b1accb2862d1240cd666972a8623fbda6b8efd37c7d9210577042566b1d1cd",
+      "bytes": 177268
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-2.png": {
+      "sha256": "3f12499959f97c2787ab2076b79bd77715ffbbf63512580ef36a4746cc688958",
+      "bytes": 189142
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-3.png": {
+      "sha256": "b8d1388decf12f389c3714aec0b1884a62a876855aa33a77a16eb254c6d12a48",
+      "bytes": 183039
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-4.png": {
+      "sha256": "6842706c9a34633a81ca9c58eecabfeecc511e9f37685397a9852f461695318e",
+      "bytes": 183119
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-5.png": {
+      "sha256": "552a06d6544454ec0595d03d41d6d9fabcfbac835510fc52fe0b68d15c9480ac",
+      "bytes": 174083
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-6.png": {
+      "sha256": "4111dc6db0f9fd5aea25342a33fd3f38b6e9a295e9eac11751ea11fea7e4eabf",
+      "bytes": 169693
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/airplane-7.png": {
+      "sha256": "fe9b0b45aed3dbefebe29ec629f585e081b50b265a986db0bde9f2768afbd80d",
+      "bytes": 158987
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-0.png": {
+      "sha256": "f9d5b1a910e5f25a5bbc8f42301470aeedfe7ed7f780d15a083ebbec22db2f82",
+      "bytes": 387882
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-1.png": {
+      "sha256": "b9c2fbf5a70e3ed3e031b6d7314a4e3c69fdb94cfadf8f2c2e1abb2dbb5dfdc4",
+      "bytes": 407879
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-2.png": {
+      "sha256": "9873e3d9366c837e418810c195853a05c4c534a02c4ead0785c68cabdc795646",
+      "bytes": 400592
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-3.png": {
+      "sha256": "4a554f3c0c22e9d94fe778a71e70cdbf1a4d37ebe8fffc2aa8e0b95d1e76f222",
+      "bytes": 376591
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-4.png": {
+      "sha256": "d93bb6e5a1f87738ac59f479d252323c2ebb88113c5f5524793b83fc24dae707",
+      "bytes": 375140
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-5.png": {
+      "sha256": "0398b23bf3a56745595072501ae6e9d24646958c8332020292145026eb37944e",
+      "bytes": 387112
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-6.png": {
+      "sha256": "baa1252178c778357a709923724203ab5edd7234070ea027c5aef1347bc9b5a2",
+      "bytes": 384149
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/candle-7.png": {
+      "sha256": "b0847d72198ef80b48626115138ba702665a0a613697db4cecb9332efa12b035",
+      "bytes": 369747
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-0.png": {
+      "sha256": "bd2f228d71385f9a658edbb69b8c93fbe07f1d8153ad853a9823af99e8f9ced1",
+      "bytes": 296471
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-1.png": {
+      "sha256": "5df1bbab8f43b05f538ef45078fedc9f4c70d279c5ee81b73de2dcafe58b46c5",
+      "bytes": 289870
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-2.png": {
+      "sha256": "a77102a109a905e6d5100c4d0852756763eec13eed31d0f81fb29080d2239132",
+      "bytes": 281588
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-3.png": {
+      "sha256": "2f6cb314b8dcfc181d5a2b7c0aea74479486ffcc812e180535421032aa37e136",
+      "bytes": 293432
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-4.png": {
+      "sha256": "3f0a758a6fdda9c60533660853fb2df9c183531f37f845068e3c0d31ae223412",
+      "bytes": 277319
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-5.png": {
+      "sha256": "2d5ceefdfdc3316aa66bb56992813430b5ed736bfef086b2fc7d3678befd6b63",
+      "bytes": 299463
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-6.png": {
+      "sha256": "f1e2344f3349b13e9996e8fedffa9cfe7b4c97a3bc382fc63c3960911c7f45fb",
+      "bytes": 293161
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/toast-7.png": {
+      "sha256": "8f7279d85a6c0b45bb27d01f1e1ec2be4cf0dd3328adf593d0ccd4b8766fc1bc",
+      "bytes": 295074
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-0.png": {
+      "sha256": "8fa7aa758dae1d12ab42bf168bba9a5214f71fd71650a28af28c820f23c1f3e5",
+      "bytes": 146893
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-1.png": {
+      "sha256": "27c842ffd79f02c4bd22a0df42d4e709cde26dc62c96339c683139510bf94c6a",
+      "bytes": 190071
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-2.png": {
+      "sha256": "e54affa6b4fc8132dad71354c34c130fad2aebba3a79346bd6492fd51215b633",
+      "bytes": 239266
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/heart-3.png": {
+      "sha256": "b4ed7355bc28d94147d8dacf1c7a870ae74eb654f7a94d8a2ca9533349e93d5b",
+      "bytes": 171281
     }
   }
 }
