@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "categories": [
+    {
+      "type": "nature",
+      "names": {
+        "en": "Nature",
+        "vi": "Thiên nhiên",
+        "id": "Alam",
+        "hi": "प्रकृति",
+        "es": "Naturaleza",
+        "pt-BR": "Natureza",
+        "fr": "Nature",
+        "ko": "자연",
+        "de": "Natur",
+        "ms": "Alam",
+        "ja": "自然",
+        "nl": "Natuur",
+        "pl": "Natura"
+      }
+    },
+    {
+      "type": "ocean",
+      "names": {
+        "en": "Ocean",
+        "vi": "Đại dương",
+        "id": "Laut",
+        "hi": "महासागर",
+        "es": "Océano",
+        "pt-BR": "Oceano",
+        "fr": "Océan",
+        "ko": "바다",
+        "de": "Ozean",
+        "ms": "Lautan",
+        "ja": "海",
+        "nl": "Oceaan",
+        "pl": "Ocean"
+      }
+    }
+  ],
+  "templates": [
+    {
+      "ownedCatalogID": "studio-cloud-butterfly",
+      "displayNames": {
+        "en": "Butterfly flutter",
+        "vi": "Bướm vỗ cánh",
+        "id": "Kepakan kupu-kupu",
+        "hi": "तितली के पंख",
+        "es": "Aleteo de mariposa",
+        "pt-BR": "Borboleta ao vento",
+        "fr": "Battement de papillon",
+        "ko": "나비의 날갯짓",
+        "de": "Schmetterlingsflug",
+        "ms": "Kepakan rama-rama",
+        "ja": "ちょうの羽ばたき",
+        "nl": "Vlinderfladder",
+        "pl": "Trzepot motyla"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-2.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-0.png",
+      "complexity": "easy",
+      "category": "nature",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    },
+    {
+      "ownedCatalogID": "studio-cloud-whale",
+      "displayNames": {
+        "en": "A little whale hello",
+        "vi": "Cá voi nhỏ chào bạn",
+        "id": "Salam paus kecil",
+        "hi": "नन्ही व्हेल का नमस्ते",
+        "es": "Un saludo de ballena",
+        "pt-BR": "Olá, pequena baleia",
+        "fr": "Un petit bonjour de baleine",
+        "ko": "아기 고래의 인사",
+        "de": "Ein kleiner Wal grüßt",
+        "ms": "Salam paus kecil",
+        "ja": "小さなくじらのあいさつ",
+        "nl": "Een kleine walvisgroet",
+        "pl": "Mały wieloryb wita"
+      },
+      "imageUrl": [
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-0.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-1.png",
+        "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-2.png"
+      ],
+      "thumbnail": "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-0.png",
+      "complexity": "easy",
+      "category": "ocean",
+      "isPremium": true,
+      "isEnable": true,
+      "copyright": false
+    }
+  ],
+  "stickers": [],
+  "assets": {
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-0.png": {
+      "sha256": "ae0814eec702bf327beb1b2018402b7dc281b69b3ea9225b736eb503960e97c0",
+      "bytes": 244131
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-1.png": {
+      "sha256": "359c32e1997c152959610c52d2b3c96b5554c4872afc7081a4a852eece8cb54c",
+      "bytes": 343095
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/butterfly-2.png": {
+      "sha256": "29d2b23ae9f6a197c2be3f0a446015aeef7f25bfc7a71a855c1a49ea6ffcf207",
+      "bytes": 249521
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-0.png": {
+      "sha256": "0d8e5b559f6dd2dd9270d49ba893859c54124e1d623e6abf03b12cda5b6f91ef",
+      "bytes": 228588
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-1.png": {
+      "sha256": "33ec4c0a6954797eeacc54ff450beebbd9361763ed4383a278190c497b9a4aea",
+      "bytes": 236777
+    },
+    "https://lessbyte.app/apps/flipbookstudio/catalog/assets/whale-2.png": {
+      "sha256": "8be6f526c1252276c50e05fe8b6267d8ecd056fb281a62fc1bb58e7dc09c2d3d",
+      "bytes": 227406
+    }
+  }
+}
