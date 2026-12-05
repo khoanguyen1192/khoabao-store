@@ -1,14 +1,14 @@
-# Privacy Policy for QR Inventory & Barcode Scanner
+# Privacy Policy for QR Inventory - Barcode Scanner
 
 **Effective Date:** August 19, 2026<br>
-**Last Updated:** November 26, 2026<br>
+**Last Updated:** December 5, 2026<br>
 **Developer:** Khoa Bảo Store (Legal Owner: NGUYEN DINH BAO KHOA)
 
 ---
 
 ## 1. Introduction
 
-This Privacy Policy explains how the iOS application **QR Inventory & Barcode Scanner** (also displayed in the app as **QR Scanner**) (the “App”) handles information when you scan or create codes, organize a code library, manage inventory projects, use product lookup, optionally create and manage Dynamic QR links and Insights, or purchase a subscription.
+This Privacy Policy explains how the iOS application **QR Inventory - Barcode Scanner** (displayed on the Home Screen as **QR Inventory**, and previously as **QR Scanner**) (the “App”) handles information when you scan or create codes, organize a code library, manage inventory projects, use product lookup, optionally create and manage Dynamic QR links and Insights, or purchase a subscription.
 
 The App is developed and maintained by **Khoa Bảo Store** (“we,” “us,” or “our”). By using the App, you acknowledge the practices described in this Privacy Policy. If you do not agree with this policy, please do not use the App.
 
@@ -23,6 +23,7 @@ The App does not require you to create an account.
 - When you request product information for a numeric barcode, the barcode is sent to the Open Food Facts API.
 - Firebase may process app configuration, installation, technical, and app-usage information when those services are enabled.
 - RevenueCat and Apple process subscription and purchase information needed to provide and restore premium access.
+- In versions supporting AI QR artwork, you can optionally send an art description and a chosen style to our backend and its image-generation providers. The genuine QR is composed and checked locally. See Section 5.7.
 - We do not sell your personal data.
 - We do not use your scanned content, inventory records, contacts, calendar data, or photos for advertising.
 - The App does not currently request the Identifier for Advertisers (IDFA) or track you across apps and websites owned by other companies.
@@ -42,7 +43,7 @@ Depending on the features you use, the App may store the following data locally 
 - CSV catalogs you import and reports you generate
 - App preferences, onboarding status, theme and language choices, free-scan counters, and cached subscription status
 
-This content remains on your device unless you intentionally share or export it, request an online product lookup, explicitly create or manage a Dynamic QR link as described in Section 5.6, or use an operating-system action that sends the content to another app or service.
+This content remains on your device unless you intentionally share or export it, request an online product lookup, explicitly create or manage a Dynamic QR link as described in Section 5.6, optionally request AI artwork as described in Section 5.7, or use an operating-system action that sends the content to another app or service.
 
 ### 3.2 CSV Import and Export
 
@@ -116,7 +117,7 @@ Learn more:
 
 The App integrates RevenueCat to mirror, validate, synchronize, and analyze subscription transactions. RevenueCat may process:
 
-- An anonymous App User ID
+- A pseudonymous App User ID (including RevenueCat-generated IDs)
 - App and device technical information
 - Product identifiers
 - Purchase and subscription history
@@ -186,6 +187,28 @@ Learn more:
 
 ---
 
+### 5.7 Optional AI QR Artwork
+
+AI Creator is optional, requires internet access and an active eligible Plus subscription, and is subject to available generation allowances and service capacity. Before a generation request, the App asks you to confirm that your description and selected visual style will be sent to the service. Do not include private, confidential, or sensitive information in your description.
+
+**What is sent and why.** Our QR Inventory backend receives the art description, a predefined style, a random request identifier, Firebase App Check integrity evidence, and Apple-signed subscription evidence. We use these to generate a background, verify current access, prevent fraud, enforce allowances, and recover an interrupted request. A verified transaction may include product, purchase/expiry dates, storefront, currency and price. We do not receive payment-card or bank details. Subscription-related identifiers are pseudonymous identifiers, not a claim of anonymous data.
+
+**AI providers.** The service requests an original background from OpenAI. After an eligible temporary provider error, it may route the description and style once to Google Gemini. These providers receive the art direction needed to produce the background; we do not send them your QR payload or scanned URL, inventory records, imported personal photos, portrait, subscription evidence, or App Check token. A genuine QR code is composed into the returned background and checked on your device. Your description and provider-generated background may be processed or retained by the provider for service delivery, safety, abuse prevention and other purposes described in its terms, privacy documentation and applicable account settings. We do not promise zero retention by these providers.
+
+- [OpenAI API data controls](https://platform.openai.com/docs/guides/your-data)
+- [Google Gemini API terms and data use](https://ai.google.dev/gemini-api/terms)
+- [Google Cloud privacy notice](https://cloud.google.com/terms/cloud-privacy-notice)
+
+**Our recovery and financial records.** Our application database does not intentionally store the raw description or signed subscription evidence. It stores a generated background, a hash binding the description/style to the request, request state, provider label, timestamps and a pseudonymous request/subscription identity for recovery and abuse prevention. Generated-result recovery is valid for up to 24 hours; these job records then become eligible for automatic deletion. Firestore TTL deletion is asynchronous, so this is not a promise that every server copy is deleted exactly at 24 hours.
+
+We also keep pseudonymous quota and cost/funding records to enforce generation limits and prevent a reinstall, repeated request or restore from creating duplicate allowance. Daily/monthly usage counters generally become eligible for deletion after 40 days. Subscription service-window funding records become eligible after the window ends plus 7 days; aggregate financial records may remain for up to 70 days after activity, and monthly spend records until 70 days after the month ends. Bounded internal Sandbox test-allowance records may remain without automatic expiry. Infrastructure logs, backups and provider-held information follow the applicable providers' retention settings and legal obligations. Removing the App does not itself remove these server-side records.
+
+**Local data and choices.** The App keeps a protected, backup-excluded recovery file with your description, style, request identifier and any generated background. It is cleared after that generated artwork is successfully saved, or when invalid or expired data is next accessed. A saved QR design contains the resulting image and your local QR content, not the description or signed subscription evidence. You may decline AI generation and keep using local templates and photo customization. Saving, deleting or sharing local artwork does not change copies already exported to other services. Contact us under Section 11 for requests concerning records under our control; never send us a private API key, full signed transaction, or sensitive QR content.
+
+Descriptions, images, QR contents and raw subscription evidence are not added to our Firebase Analytics events. Existing analytics/service diagnostics may still be processed as described above, including service-integrity and network metadata used to operate and protect the backend.
+
+---
+
 ## 6. How We Use Information
 
 We process information described in this policy to:
@@ -213,9 +236,9 @@ Locally stored data remains on your device until you delete individual records, 
 
 Firebase, RevenueCat, Apple, Open Food Facts, and any destination you choose for sharing or exporting retain information according to their own policies and legal obligations. Apple purchase records may remain associated with your Apple ID even after the App is deleted so that purchases can be restored and financial obligations can be met.
 
-For Dynamic QR link details, request aggregates, hashed quota records, device-bound management rights and deletion limitations, see Section 5.6. Removing the App does not automatically delete these online records.
+For Dynamic QR link details, request aggregates, hashed quota records, device-bound management rights and deletion limitations, see Section 5.6. For AI descriptions, provider processing, generated backgrounds, recovery and pseudonymous quota/cost records, see Section 5.7. Removing the App does not automatically delete these online records.
 
-For a privacy request concerning data under our control, contact us using Section 11. We may ask for information reasonably necessary to locate a relevant anonymous installation or transaction record. We cannot delete information controlled solely by Apple or a third-party destination on your behalf.
+For a privacy request concerning data under our control, contact us using Section 11. We may ask for information reasonably necessary to locate a relevant pseudonymous installation or transaction record. We cannot delete information controlled solely by Apple or a third-party destination on your behalf.
 
 ---
 
@@ -237,6 +260,7 @@ You can also:
 
 - Delete saved codes, projects, or inventory records in the App
 - Decline or revoke Camera, Photos, Contacts, or Calendar permission in iOS Settings
+- Choose not to use AI Creator; use on-device templates/photos instead, and manage or delete saved artwork locally
 - Choose not to create a Dynamic QR link; edit, pause, expire or delete existing Dynamic links while you retain management access
 - Choose not to request online product lookup
 - Choose not to share or export local content
