@@ -94,4 +94,13 @@
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://lessbyte.app/apps/coin-dossier/</loc>
+  </url>
+  <url>
+    <loc>https://lessbyte.app/apps/coin-dossier/old-coin-value/</loc>
+  </url>
+  <url>
+    <loc>https://lessbyte.app/apps/coin-dossier/1964-kennedy-half-dollar/</loc>
+  </url>
 </urlset>
