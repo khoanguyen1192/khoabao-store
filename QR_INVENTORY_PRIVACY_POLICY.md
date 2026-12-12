@@ -1,7 +1,7 @@
 # Privacy Policy for QR Inventory - Barcode Scanner
 
 **Effective Date:** August 19, 2026<br>
-**Last Updated:** December 5, 2026<br>
+**Last Updated:** December 12, 2026<br>
 **Developer:** Khoa Bảo Store (Legal Owner: NGUYEN DINH BAO KHOA)
 
 ---
@@ -104,7 +104,9 @@ When **Firebase Analytics** collection is enabled in the production configuratio
 
 We use this information to operate the App, understand aggregate feature usage, improve reliability and usability, measure purchase-flow performance, and configure features. We do not intentionally include scanned code payloads, selected photos, contact or calendar content, imported CSV content, or inventory record details in Firebase analytics events.
 
-**Optional ad measurement in version 1.1.7.** In version 1.1.7, ad measurement is off by default and can be enabled during onboarding or in the app’s privacy settings. If enabled, Google’s on-device conversion measurement uses de-identified app event data to measure installs. Starting in version 1.1.8, ad measurement is disabled. Firebase Analytics continues to measure app usage. We do not provide scanned content, email addresses, or phone numbers for ad measurement.
+**Optional ad measurement in version 1.1.7.** Ad measurement is off by default and can be enabled during onboarding or in the app’s privacy settings in version 1.1.7. Google’s on-device conversion measurement uses de-identified app event data to measure app installs. From 1.1.8 through 1.1.15, ad measurement is disabled. Firebase Analytics continues to measure app usage. We do not provide scanned content, email addresses, or phone numbers for advertising measurement.
+
+**Optional measurement starting in version 1.1.16.** Both usage analytics and advertising campaign measurement start off. You may decline both, enable usage analytics alone, or enable both. Settings lets you withdraw either consent. Turning off usage analytics also turns off campaign measurement and clears local Firebase Analytics data. Ad personalization and ad user data remain disabled.
 
 If Firebase Analytics collection is disabled in a release configuration, developer-defined analytics events are not sent to Firebase Analytics. Firebase Remote Config may still process the technical and installation information required to provide remote configuration.
 
